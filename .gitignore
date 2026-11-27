@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
