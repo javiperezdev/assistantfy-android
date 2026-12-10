@@ -1,0 +1,16 @@
+Generic single-database configuration.
+
+# Pasos para hacer migraciones 
+
+1. Cambia tus modelos SQLModel.
+2. Desde backend/, genera una revisión:
+
+   alembic revision --autogenerate -m "descripcion_del_cambio"
+
+3. Abre el nuevo archivo de migrations/versions/ y revisa lo que propone. Alembic no detecta todos los cambios a la perfección; revisa especialmente claves foráneas, restricciones y operaciones que puedan borrar datos.
+
+4. Aplica la migración a la base de datos de desarrollo:
+
+   alembic upgrade head
+   
+5. Comprueba el esquema y guarda en Git los modelos y la nueva revisión.
